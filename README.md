@@ -128,7 +128,7 @@ Insurers missing from this table have no audited IRDAI figure on our insurer pag
 | [Aditya Birla Health](https://happyinsurance.in/health-insurance/aditya-birla-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 78.60 |
 | [Bajaj General](https://happyinsurance.in/health-insurance/bajaj-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 90.02 |
 | [Care Health](https://happyinsurance.in/health-insurance/care-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 70.81 |
-| [Cholamandalam MS](https://happyinsurance.in/health-insurance/cholamandalam-ms/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 48.71 |
+| [Cholamandalam MS](https://happyinsurance.in/health-insurance/cholamandalam-ms/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | held |
 | [Generali Central](https://happyinsurance.in/health-insurance/generali-central/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 94.96 |
 | [HDFC ERGO](https://happyinsurance.in/health-insurance/hdfc-ergo/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 88.42 |
 | [ICICI Lombard](https://happyinsurance.in/health-insurance/icici-lombard/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 80.49 |
@@ -161,17 +161,17 @@ No audited IRDAI figure for this measure is on our insurer pages.
 | Insurer | Scope | FY 2023-24 | FY 2024-25 | FY 2025-26 |
 |---|---|---|---|---|
 | [Aditya Birla Health](https://happyinsurance.in/health-insurance/aditya-birla-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 22.42 | 15.93 | 16.82 |
-| [Bajaj General](https://happyinsurance.in/health-insurance/bajaj-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 8.70 | 7.16 | 8.21 |
+| [Bajaj General](https://happyinsurance.in/health-insurance/bajaj-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
 | [Care Health](https://happyinsurance.in/health-insurance/care-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 40.15 | 47.16 | 42.19 |
 | [Galaxy Health](https://happyinsurance.in/health-insurance/galaxy-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | -- | -- | 28.57 |
-| [HDFC ERGO](https://happyinsurance.in/health-insurance/hdfc-ergo/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 41.33 | 44.68 | 45.26 |
-| [ICICI Lombard](https://happyinsurance.in/health-insurance/icici-lombard/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 30.53 | 36.55 | 56.08 |
+| [HDFC ERGO](https://happyinsurance.in/health-insurance/hdfc-ergo/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
+| [ICICI Lombard](https://happyinsurance.in/health-insurance/icici-lombard/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
 | [ManipalCigna](https://happyinsurance.in/health-insurance/manipalcigna/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 25.85 | 26.25 | 45.66 |
 | [Niva Bupa](https://happyinsurance.in/health-insurance/niva-bupa/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 39.49 | 43.86 | 29.38 |
-| [Royal Sundaram](https://happyinsurance.in/health-insurance/royal-sundaram/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 66.33 | 57.78 | 98.78 |
-| [SBI General](https://happyinsurance.in/health-insurance/sbi-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 46.23 | 72.34 | 65.97 |
+| [Royal Sundaram](https://happyinsurance.in/health-insurance/royal-sundaram/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
+| [SBI General](https://happyinsurance.in/health-insurance/sbi-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
 | [Star Health](https://happyinsurance.in/health-insurance/star-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 53.49 | 52.67 | 54.13 |
-| [Tata AIG](https://happyinsurance.in/health-insurance/tata-aig/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 52.38 | 54.13 | 64.81 |
+| [Tata AIG](https://happyinsurance.in/health-insurance/tata-aig/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
 
 Scope: for a standalone health insurer, both counts are health. For a general insurer (scope Mixed), the complaints cover the whole company, motor and other cover included, because complaints are filed as one total across all lines. The claims are health claims only.
 
@@ -204,6 +204,8 @@ Oriental Insurance, claim complaints per 10,000 claims, all lines: our insurer p
 
 These counts cover the whole company for insurers that also sell motor and other cover, so this is not a health-only rate. Compare it only within this table.
 
+IFFCO Tokio: complaints rose from 1,736 to 4,396 over the three years, while the claims IFFCO reports across all lines fell from 1,355,398 to 688,136. Its health claim count fell most. Both counts are as IFFCO filed them.
+
 ## All complaints per 10,000 claims
 
 Every complaint the insurer received, not only those about claims, per 10,000 health claims handled. Unit: per 10,000 claims. Data as of 2026-12-02.
@@ -216,17 +218,23 @@ No audited IRDAI figure for this measure is on our insurer pages.
 
 | Insurer | Scope | FY 2023-24 | FY 2024-25 | FY 2025-26 |
 |---|---|---|---|---|
-| [Bajaj General](https://happyinsurance.in/health-insurance/bajaj-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 14.24 | 12.08 | 13.28 |
+| [Bajaj General](https://happyinsurance.in/health-insurance/bajaj-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
 | [ManipalCigna](https://happyinsurance.in/health-insurance/manipalcigna/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 39.07 | 41.63 | 62.58 |
-| [Royal Sundaram](https://happyinsurance.in/health-insurance/royal-sundaram/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | 106.97 | 95.24 | 129.59 |
+| [Royal Sundaram](https://happyinsurance.in/health-insurance/royal-sundaram/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Mixed | held | held | held |
 
 Scope Mixed: the complaints cover the whole company, the claims are health claims only.
 
 ## Held figures
 
-A figure in doubt is marked held until it is confirmed, never estimated. A figure is held only where our insurer page itself shows --:
+A figure in doubt is marked held until it is confirmed, never estimated. These return once confirmed:
+
+Claim complaints per 10,000 claims, general insurers marked Mixed in that table, all three years: held because complaints from the whole company divided by health claims alone overstate the rate a health buyer would see.
+
+All complaints per 10,000 claims, general insurers marked Mixed in that table: held for the same reason.
 
 Cholamandalam MS, claim complaints per 10,000 claims, all lines: our insurer page shows -- while we confirm the figure. It returns here when the page shows it.
+
+Cholamandalam MS, incurred claims ratio, FY 2025-26 (filed): being corrected. Our first reading of the insurer's FY 2025-26 filing picked up the previous year's claims figure.
 
 ## Files
 
