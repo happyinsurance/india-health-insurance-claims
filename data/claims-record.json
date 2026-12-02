@@ -1,0 +1,1101 @@
+{
+ "title": "Indian health insurers: claims record",
+ "publisher": "HappyInsurance",
+ "url": "https://happyinsurance.in",
+ "licence": "CC BY 4.0 for the compilation only; credit HappyInsurance (compiler, happyinsurance.in) and cite IRDAI and the insurers as sources of the figures",
+ "data_as_of": "2026-10-01",
+ "order": "A to Z by insurer name; not a ranking",
+ "units": {
+  "csr_count": "%",
+  "csr_value": "%",
+  "icr": "%",
+  "claim_complaints": "per 10,000"
+ },
+ "held": [
+  {
+   "insurer_id": "bajaj-general",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "bajaj-general",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "cholamandalam-ms",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "generali-central",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "hdfc-ergo",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "icici-lombard",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "iffco-tokio",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "indusind",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "liberty-general",
+   "metric": "icr",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "liberty-general",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "national-insurance",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "royal-sundaram",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "sbi-general",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "tata-aig",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "new-india-assurance",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "universal-sompo",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "zuno-general",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "kotak-general",
+   "metric": "csr_count",
+   "financial_year": "2023-24",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "kotak-general",
+   "metric": "icr",
+   "financial_year": "all",
+   "status": "held: under review"
+  },
+  {
+   "insurer_id": "kotak-general",
+   "metric": "claim_complaints",
+   "financial_year": "all",
+   "status": "held: under review"
+  }
+ ],
+ "rows": [
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2024-25",
+   "value": 95.9394,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 97.2563,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 91.1251,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 75.9666,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 78.6,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2023-24",
+   "value": 22.415,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2024-25",
+   "value": 15.9316,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Aditya Birla Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2025-26",
+   "value": 16.8226,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Bajaj General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 96.2102,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Bajaj General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2024-25",
+   "value": 96.9272,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Bajaj General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 90.02,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2024-25",
+   "value": 96.8503,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 97.0693,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 93.9014,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 65.0971,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 70.81,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2023-24",
+   "value": 40.1484,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2024-25",
+   "value": 47.1614,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Care Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2025-26",
+   "value": 42.1921,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Cholamandalam MS",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 87.163,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Cholamandalam MS",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 88.0323,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Cholamandalam MS",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 86.6325,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Cholamandalam MS",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 48.71,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Galaxy Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2024-25",
+   "value": 79.3651,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Galaxy Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 90.4416,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Galaxy Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 84.8373,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Galaxy Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 8.3342,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Galaxy Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 19.26,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Galaxy Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2025-26",
+   "value": 28.5714,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Generali Central",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 93.9348,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Generali Central",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 94.3974,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Generali Central",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 99.4497,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Generali Central",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 94.96,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "HDFC ERGO",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 97.7973,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "HDFC ERGO",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 96.8875,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "HDFC ERGO",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 87.0404,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "HDFC ERGO",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 88.42,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ICICI Lombard",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 94.3427,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ICICI Lombard",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 90.8849,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ICICI Lombard",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 85.5337,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "ICICI Lombard",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 80.49,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "IFFCO Tokio",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 83.7254,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "IFFCO Tokio",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2023-24",
+   "value": 88.2393,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "IFFCO Tokio",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 85.3123,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "IFFCO Tokio",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 93.77,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "IndusInd General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 87.9961,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "IndusInd General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 97.0964,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "IndusInd General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 91.07,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Liberty General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 93.695,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Liberty General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2023-24",
+   "value": 93.2777,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2024-25",
+   "value": 93.7117,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 95.8676,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 73.1645,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 73.3129,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 86.46,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2023-24",
+   "value": 25.8455,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2024-25",
+   "value": 26.2466,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "ManipalCigna",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2025-26",
+   "value": 45.6605,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "National Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 93.5193,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "National Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 95.2319,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "National Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 95.7693,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "National Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 94.2369,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "New India Assurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 97.1525,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "New India Assurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 101.2818,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "New India Assurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 99.5165,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2024-25",
+   "value": 92.5482,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 94.5425,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 87.8522,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 61.6348,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 68.55,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2023-24",
+   "value": 39.4904,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2024-25",
+   "value": 43.8614,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Niva Bupa",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2025-26",
+   "value": 29.3802,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Oriental Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 90.1433,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Oriental Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 103.7672,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Oriental Insurance",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 108.1103,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Royal Sundaram",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 89.3958,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Royal Sundaram",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 94.0839,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Royal Sundaram",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 97.1974,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Royal Sundaram",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 97.12,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "SBI General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 94.4638,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "SBI General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 93.7408,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "SBI General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 94.2007,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "SBI General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 84.95,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2024-25",
+   "value": 86.4238,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 91.2988,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 88.4103,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 70.5322,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 68.46,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2023-24",
+   "value": 53.4931,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2024-25",
+   "value": 52.6731,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Star Health",
+   "insurer_type": "Standalone health insurer",
+   "metric": "claim_complaints",
+   "financial_year": "2025-26",
+   "value": 54.132,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Tata AIG",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 90.0503,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Tata AIG",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 87.7176,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Tata AIG",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 80.6527,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Tata AIG",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 74.52,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "United India",
+   "insurer_type": "General insurer (public sector)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 100.0893,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Universal Sompo",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 84.7651,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Universal Sompo",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 72.1084,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Universal Sompo",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 96.4051,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Universal Sompo",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 94.35,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Zuno General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 92.8778,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Zuno General",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 91.016,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Zuno General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2024-25",
+   "value": 96.1456,
+   "basis": "audited",
+   "source": "IRDAI Handbook, 2024-25 edition"
+  },
+  {
+   "insurer": "Zuno General",
+   "insurer_type": "General insurer (private)",
+   "metric": "icr",
+   "financial_year": "2025-26",
+   "value": 95.96,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Zurich Kotak",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_count",
+   "financial_year": "2025-26",
+   "value": 93.4612,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  },
+  {
+   "insurer": "Zurich Kotak",
+   "insurer_type": "General insurer (private)",
+   "metric": "csr_value",
+   "financial_year": "2025-26",
+   "value": 93.0663,
+   "basis": "filed",
+   "source": "the insurer's own fourth-quarter return"
+  }
+ ]
+}
