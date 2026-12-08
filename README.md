@@ -2,13 +2,13 @@
 
 Claim settlement ratio, incurred claims ratio and complaints for the health insurers we place in India, for the last three financial years. Figures come from the IRDAI Handbook on Indian Insurance Statistics (audited), the IRDAI Annual Report and each insurer's own public filings. Every figure is the one our insurer page shows, with the same year and scope.
 
-Compiled and checked by [HappyInsurance](https://happyinsurance.in/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record). Data as of 2026-12-02. Insurers are listed A to Z. The order is not a ranking.
+Compiled and checked by [HappyInsurance](https://happyinsurance.in/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record). Data as of 2026-12-09. Insurers are listed A to Z. The order is not a ranking.
 
 How to read the tables: each measure has up to two tables. The first holds audited figures from IRDAI. The second holds figures from the insurer's own public filings, which IRDAI has not yet audited. The two sources can be worked out differently, so compare years within one table. The Scope column says whether a figure covers health cover only or the whole company. General insurers also sell motor and other cover, and for some measures they file one figure for the whole company. A cell with -- means our insurer page shows no figure for that year. A cell marked held means we are still confirming the figure (see Held figures).
 
 ## Claim settlement ratio by number of claims
 
-Share of claims paid, counted by number of claims. Unit: %. Data as of 2026-12-02.
+Share of claims paid, counted by number of claims. Unit: %. Data as of 2026-12-09.
 
 ### From IRDAI (audited)
 
@@ -53,7 +53,7 @@ Insurers missing from this table have no audited IRDAI figure on our insurer pag
 
 ## Claim settlement ratio by amount
 
-Share of the claimed amount that was paid. Unit: %. Data as of 2026-12-02.
+Share of the claimed amount that was paid. Unit: %. Data as of 2026-12-09.
 
 ### From IRDAI (audited)
 
@@ -87,7 +87,7 @@ No audited IRDAI figure for this measure is on our insurer pages.
 
 ## Incurred claims ratio (ICR)
 
-Of every ₹100 of health premium earned, the share paid out as claims. Unit: %. Data as of 2026-12-02.
+Of every ₹100 of health premium earned, the share paid out as claims. Unit: %. Data as of 2026-12-09.
 
 ### From IRDAI (audited)
 
@@ -128,7 +128,7 @@ Insurers missing from this table have no audited IRDAI figure on our insurer pag
 | [Aditya Birla Health](https://happyinsurance.in/health-insurance/aditya-birla-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 78.60 |
 | [Bajaj General](https://happyinsurance.in/health-insurance/bajaj-general/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 90.02 |
 | [Care Health](https://happyinsurance.in/health-insurance/care-health/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 70.81 |
-| [Cholamandalam MS](https://happyinsurance.in/health-insurance/cholamandalam-ms/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | held |
+| [Cholamandalam MS](https://happyinsurance.in/health-insurance/cholamandalam-ms/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 100.55 |
 | [Generali Central](https://happyinsurance.in/health-insurance/generali-central/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 94.96 |
 | [HDFC ERGO](https://happyinsurance.in/health-insurance/hdfc-ergo/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 88.42 |
 | [ICICI Lombard](https://happyinsurance.in/health-insurance/icici-lombard/?utm_source=github&utm_medium=dataset&utm_campaign=claims-record) | Health only | 80.49 |
@@ -150,7 +150,7 @@ Insurers missing from this table have no audited IRDAI figure on our insurer pag
 
 ## Claim complaints per 10,000 claims
 
-Complaints about claims, per 10,000 health claims handled. Unit: per 10,000 claims. Data as of 2026-12-02.
+Complaints about claims, per 10,000 health claims handled. Unit: per 10,000 claims. Data as of 2026-12-09.
 
 ### From IRDAI (audited)
 
@@ -177,7 +177,7 @@ Scope: for a standalone health insurer, both counts are health. For a general in
 
 ## Claim complaints per 10,000 claims, all lines (whole company)
 
-Complaints about claims, per 10,000 claims handled, both counted across the whole company. Unit: per 10,000 claims. Data as of 2026-12-02.
+Complaints about claims, per 10,000 claims handled, both counted across the whole company. Unit: per 10,000 claims. Data as of 2026-12-09.
 
 ### From IRDAI (audited)
 
@@ -208,7 +208,7 @@ IFFCO Tokio: complaints rose from 1,736 to 4,396 over the three years, while the
 
 ## All complaints per 10,000 claims
 
-Every complaint the insurer received, not only those about claims, per 10,000 health claims handled. Unit: per 10,000 claims. Data as of 2026-12-02.
+Every complaint the insurer received, not only those about claims, per 10,000 health claims handled. Unit: per 10,000 claims. Data as of 2026-12-09.
 
 ### From IRDAI (audited)
 
@@ -233,8 +233,6 @@ Claim complaints per 10,000 claims, general insurers marked Mixed in that table,
 All complaints per 10,000 claims, general insurers marked Mixed in that table: held for the same reason.
 
 Cholamandalam MS, claim complaints per 10,000 claims, all lines: our insurer page shows -- while we confirm the figure. It returns here when the page shows it.
-
-Cholamandalam MS, incurred claims ratio, FY 2025-26 (filed): being corrected. Our first reading of the insurer's FY 2025-26 filing picked up the previous year's claims figure.
 
 ## Files
 
